@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emma Welding & Fabrication</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-screwdriver-wrench"></i> Emma <span>Fab</span>
+        </div>
+        <nav class="nav-menu">
+           
+                <a href="#hero">Home</a>
+                <a href="#services">Services</a>
+                <a href="#compliance">Compliance</a>
+                <a href="#calculator">Quote Estimator</a>
+                <a href="#contact">Contact</a>
+        </nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Precision Welding & Heavy Fabrication</h1>
+            <p>Industrial, commercial, and custom structural steel solutions built to last.</p>
+            <a href="#contact" class="btn">Get a Free Quote</a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Core Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="card-image">
+                    <img src="images/Gemini_Generated_Image_m5lucbm5lucbm5lu.png" alt="Structural Welding">
+                </div>
+                <i class="fa-solid fa-weld"></i>
+                <h3>Structural Welding</h3>
+                <p>Heavy-duty steel frameworks, beam installations, and building foundations.</p>
+            </div>
+            <div class="service-card">
+               <div class="card-image">
+                    <img src="images/structural work.png" alt="Custom Fabrication">
+                </div>     
+                <i class="fa-solid fa-car"></i>
+                <h3>Custom Fabrication</h3>
+                <p>Tailor-made gates, railings, trailers, and specialized industrial machinery.</p>
+            </div>
+            <div class="service-card">
+                <div class="card-image">
+                    <img src="images/pipline weldering.png" alt="Pipeline Fabrication">
+                </div>
+                <i class="fa-solid fa-tank"></i>
+                <h3>Pipeline & Tank Fab</h3>
+                <p>High-pressure code welding for oil, gas, and water storage systems.</p>
+            </div>
+            <div class="service-card">
+                <div class="card-image">
+                    <img src="images/Iron door.PNG" alt="Iron Door">
+                </div>
+                <i class="fa-solid fa-door-open"></i>
+                <h3>Iron Door</h3>
+                <p>Heavy-duty iron doors for industrial and commercial applications.</p>
+            </div>
+            <div class="service-card">
+                <div class="card-image">
+                    <img src='https://promong.com/817/grinding-mill-with-tigmax-petrol-engine-gx160-55hp.jpg' alt="Local Grinding Mill">
+                </div>
+                <i class="fa-solid fa-railway"></i>
+                <h3>Local Grinding Mill</h3>
+                <p>Locally sourced and maintained grinding mill for industrial applications.</p>
+            </div>
+            <div class="service-card">
+                <div class="card-image">
+                    <img src="https://ixp.glmetalfab.com/2020/10/tuscany-wrought-iron-railing-metal-balcony-rail.jpg" alt="Wrought Iron Railing">
+                </div>
+                <i class="fa-solid fa-railway"></i>
+                <h3>Wrought Iron Railing</h3>
+                <p>Elegant and durable railing solutions for residential and commercial properties.</p>
+            </div>
+            <div class="service-card">
+                <div class="card-image">
+                    <img src="https://pictures-nigeria.jijistatic.net/185068598_NjIwLTgyNS01ODlkZjk1ZmU5.webp" alt="Iron Gate">
+                </div>
+                <i class="fa-solid fa-weld"></i>
+                <h3>Iron Gate</h3>
+                <p>Custom-designed iron gates for residential and commercial properties.</p>
+            </div>
+            <div class="service-card">
+                <div class="card-image">
+                    <img src="https://res.cloudinary.com/kivel59/image/upload/v1718001216/ZylagBucket/listings/fldlxkcvcfgka6levnfs.jpg" alt="Burglary Protector">
+                </div>
+                <i class="fa-solid fa-weld"></i>
+                <h3>Burglary Protector</h3>
+                <p>Tailor-made security solutions for residential and commercial properties.</p>
+            </div>
+            <div class="service-card">
+                <div class="card-image">
+                    <img src="https://pictures-nigeria.jijistatic.net/105441550_NjIwLTgyNy0zNWE2MDM2MjhjLTE.webp" alt="Lockable Burglary Protector">
+                </div>
+                <i class="fa-solid fa-lock"></i>
+                <h3>Lockable Burglary Protector</h3>
+                <p>Secure and reliable protection for your property with lockable features.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="compliance" class="compliance">
+        <div class="compliance-container">
+            <h2>Fully Registered & Certified</h2>
+            <p>We operate with total transparency and legal backing. View our Corporate Affairs Commission (CAC) registration details below.</p>
+            <div class="cac-badge" id="viewCacBtn" style="cursor: pointer;">
+                <i class="fa-solid fa-file-shield"></i>
+                <span>Click to View CAC Certificate</span>
+            </div>
+        </div>
+    </section>
+
+    <div id="cacModal" class="modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 1000;">
+        <div class="modal-content" style="background: white; max-width: 500px; margin: 10% auto; padding: 20px; position: relative; border-radius: 8px;">
+            <span class="close-btn" id="closeCacBtn" style="position: absolute; right: 15px; top: 10px; font-size: 24px; cursor: pointer;">&times;</span>
+            <h3>CAC Certificate of Incorporation</h3>
+            <p class="rc-number">RC NUMBER: RC-12345678</p>
+            <div class="certificate-placeholder" style="border: 2px dashed #333; padding: 20px; text-align: center;">
+                <div class="cert-seal">
+                    <i class="fa-solid fa-gavel" style="font-size: 40px; color: gold;"></i>
+                </div>
+                <h4>FEDERAL REPUBLIC OF NIGERIA</h4>
+                <p>Companies and Allied Matters Act 2020</p>
+                <hr>
+                <p class="cert-body">This is to certify that <strong>EMMA WELDING & FABRICATION LTD</strong> is this day incorporated under the COMPANIES AND ALLIED MATTERS ACT 2020 and that the Company is Limited by Shares.</p>
+            </div>
+        </div>
+    </div>
+
+    <section id="calculator" class="calculator">
+        <h2>Instant Job Estimator</h2>
+        <p>Get a rough estimate for your project instantly.</p>
+        <form id="calcForm">
+            <div class="form-group">
+                <label for="projectType">Project Type:</label>
+                <select id="projectType">
+                    <option value="500">Custom Gates / Railings ($500 base)</option>
+                    <option value="1500">Structural Steel Framework ($1500 base)</option>
+                    <option value="2000">Pipeline Fabrication ($2000 base)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="materialScale">Project Scale (Size/Complexity):</label>
+                <select id="materialScale">
+                    <option value="1">Small / Standard (1.0x)</option>
+                    <option value="1.5">Medium / Complex (1.5x)</option>
+                    <option value="2.5">Large / Industrial (2.5x)</option>
+                </select>
+            </div>
+            <button type="button" onclick="calculateEstimate()" class="btn">Calculate Estimate</button>
+        </form>
+        <div id="calcResult" class="calc-result" style="margin-top: 15px; font-size: 1.2rem; font-weight: bold;">
+            Estimated Cost: <span id="costOutput">$0.00</span>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Let's Build Together</h2>
+        <div class="contact-container">
+            <form id="contactForm">
+                <input type="text" placeholder="Your Name" required id="name">
+                <input type="email" placeholder="Your Email" required id="email">
+                <textarea placeholder="Describe your project details..." rows="5" required id="message"></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            <div id="status" style="display: none; margin-top: 15px; padding: 10px; border-radius: 4px;"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Emma Welding & Fabrication Ltd. All Rights Reserved.</p>
+    </footer>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
